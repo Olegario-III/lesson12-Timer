@@ -1,0 +1,35 @@
+/* Center everything */
+div {
+  text-align: center;
+  margin-top: 60px;
+  font-family: Arial, sans-serif;
+}
+
+/* Timer text */
+h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s;
+}
+
+button:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+/* Disabled buttons */
+button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
